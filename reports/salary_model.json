@@ -1,0 +1,31 @@
+{
+  "rows": 767,
+  "target": "annual salary in USD (Glassdoor estimate, hourly x 2080, monthly x 12)",
+  "cv": "5-fold KFold, shuffle, seed 42; scores in dollars on out-of-fold predictions",
+  "selected_model": "gradient_boosting",
+  "range_multipliers_p10_p90": [
+    0.727,
+    1.369
+  ],
+  "n_skill_features": 53,
+  "scores": {
+    "median_baseline": {
+      "mae": 28552.97,
+      "median_abs_error": 22765.008,
+      "r2": -0.032,
+      "within_20pct": 0.49
+    },
+    "ridge": {
+      "mae": 22280.646,
+      "median_abs_error": 16674.362,
+      "r2": 0.326,
+      "within_20pct": 0.604
+    },
+    "gradient_boosting": {
+      "mae": 20150.835,
+      "median_abs_error": 14338.799,
+      "r2": 0.379,
+      "within_20pct": 0.638
+    }
+  }
+}
